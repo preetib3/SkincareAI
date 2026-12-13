@@ -1,0 +1,12 @@
+canonical_normalized,synonym_normalized,verified
+aqua,water,True
+water,aqua,True
+tocopherol,vitamin e,True
+ascorbic acid,vitamin c,True
+retinol,vitamin a,True
+glycerin,glycerine,True
+glycerine,glycerin,True
+ci 77891,titanium dioxide,True
+titanium dioxide,ci 77891,True
+parfum,fragrance,True
+fragrance,parfum,True

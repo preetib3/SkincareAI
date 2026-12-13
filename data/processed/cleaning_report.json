@@ -1,0 +1,36 @@
+{
+  "status": "OK",
+  "nykaa": {
+    "source": "nykaa",
+    "input_product_rows": 100,
+    "input_ingredient_link_rows": 2731,
+    "products_duplicates_removed": 0,
+    "products_output": 100,
+    "ingredient_links_output": 2731
+  },
+  "ecommerce_cosmetics": {
+    "source": "ecommerce_cosmetics",
+    "input_rows": 12615,
+    "excluded_non_skincare": 10001,
+    "skincare_rows": 2614,
+    "duplicates_removed": 49,
+    "products_output": 2565,
+    "ingredient_links_output": 58617
+  },
+  "cureskin": {
+    "source": "cureskin",
+    "input_rows": 1499,
+    "duplicates_removed": 0,
+    "ingredients_output": 1499
+  },
+  "totals": {
+    "products": 2665,
+    "ingredient_master_rows": 1499,
+    "product_ingredient_links": 61348
+  },
+  "output_files": {
+    "products_clean": "E:\\Preeti\\AIML proj\\SkincareAI\\data\\processed\\products_clean.csv",
+    "ingredients_clean": "E:\\Preeti\\AIML proj\\SkincareAI\\data\\processed\\ingredients_clean.csv",
+    "product_ingredients_clean": "E:\\Preeti\\AIML proj\\SkincareAI\\data\\processed\\product_ingredients_clean.csv"
+  }
+}
