@@ -105,4 +105,4 @@ Full method and results are in the project report.
 
 ## Live demo
 
-[add Streamlit app link]
+[https://skincareairecom.streamlit.app/]
